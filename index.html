@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0c">
+  <meta name="description" content="Hairchanges — мужские стрижки и оформление бороды. Выбери свой стиль и запишись к барберу.">
+  <title>Hairchanges — мужские стрижки и борода</title>
+  <link rel="icon" href="assets/mark.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow-diagonal" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol>
+    <symbol id="arrow-down" viewBox="0 0 24 24"><path d="M12 4v15m-6-6 6 6 6-6"/></symbol>
+    <symbol id="arrow-up" viewBox="0 0 24 24"><path d="M12 20V5m-6 6 6-6 6 6"/></symbol>
+    <symbol id="telegram" viewBox="0 0 24 24"><path d="m3 11 17-7-3 16-6-5-3 3v-5l8-6-10 5-3-1Z" stroke-linejoin="round"/></symbol>
+    <symbol id="whatsapp" viewBox="0 0 24 24"><path d="M5 16.8 4 20l3.3-.9a8 8 0 1 0-2.3-2.3Z"/><path d="M9 8.5c-1.6 1.6 2.4 6.1 4.7 6.6.9.2 1.4-.2 1.8-1l-2.1-1.2-.8.8c-1.2-.5-2.2-1.5-2.6-2.6l.6-.7-.8-1.9Z"/></symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><path d="M7.5 4 11 8l-2 2c1 2.3 2.7 4 5 5l2-2 4 3.5c-.6 2-1.6 3.5-3.5 3.5C10 20 4 14 4 7.5 4 5.6 5.5 4.6 7.5 4Z" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="#top" aria-label="Hairchanges">
+        <img src="assets/mark.png" width="40" height="40" alt="">
+        <span>hairchanges<span class="brand-detail" data-i18n="brand">Барбершоп</span></span>
+      </a>
+      <span class="signature">Lorenzo/Eligar</span>
+      <button id="language" class="language" type="button" role="switch" aria-checked="false" aria-label="English">
+        <span lang="ru" aria-hidden="true">RU</span><span lang="en" aria-hidden="true">EN</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-visual" aria-hidden="true">
+        <img class="hero-image" src="assets/hero.webp" alt="" fetchpriority="high">
+      </div>
+      <div class="shell hero-inner">
+        <div class="hero-content">
+          <p class="eyebrow hero-reveal" data-i18n="heroLabel">Hairchanges · Барбершоп</p>
+          <h1 id="hero-title">
+            <span class="hero-line"><span data-i18n="heroFirst">Характер</span></span>
+            <span class="hero-line hero-line-muted"><span data-i18n="heroSecond">в деталях</span></span>
+          </h1>
+          <p class="lead hero-reveal" data-i18n="heroLead">Мужские стрижки и борода. Точная форма и стиль, который подходит тебе.</p>
+          <a class="glass" href="#contacts"><span data-i18n="book">Записаться</span><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+        </div>
+        <div class="hero-bottom">
+          <a class="scroll-link" href="#styles"><svg class="icon" aria-hidden="true"><use href="#arrow-down"/></svg><span data-i18n="explore">Смотреть стили</span></a>
+          <span class="hero-caption" data-i18n="heroCaption">Стрижка / Борода / Укладка</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="styles shell" id="styles" aria-labelledby="styles-title">
+      <div class="section-intro">
+        <div>
+          <p class="eyebrow reveal" data-i18n="stylesLabel">Подбор стиля</p>
+          <h2 class="text-reveal" id="styles-title"><span data-i18n="stylesTitle">Выбери свой стиль</span></h2>
+        </div>
+        <p class="lead reveal intro-note" data-i18n="stylesLead">Подберём форму под черты лица, структуру волос и то, как ты привык укладываться.</p>
+      </div>
+      <div class="portraits">
+        <figure class="portrait reveal">
+          <div class="portrait-tilt"><img src="assets/crop.webp" alt="Короткий текстурный кроп" data-i18n-alt="cropAlt" loading="lazy" width="506" height="1024"></div>
+          <figcaption><span data-i18n="crop">Текстурный кроп</span><span data-i18n="cropNote">Короткая форма</span></figcaption>
+        </figure>
+        <figure class="portrait reveal">
+          <div class="portrait-tilt"><img src="assets/slick.webp" alt="Мужская стрижка с укладкой назад" data-i18n-alt="slickAlt" loading="lazy" width="506" height="1024"></div>
+          <figcaption><span data-i18n="slick">Классика назад</span><span data-i18n="slickNote">Чистый контур</span></figcaption>
+        </figure>
+        <figure class="portrait reveal">
+          <div class="portrait-tilt"><img src="assets/beard.webp" alt="Мужчина с оформленной полной бородой" data-i18n-alt="beardAlt" loading="lazy" width="506" height="1024"></div>
+          <figcaption><span data-i18n="beard">Выверенная борода</span><span data-i18n="beardNote">Чёткие линии</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="craft" aria-labelledby="craft-title">
+      <div class="shell craft-inner">
+        <div class="craft-image reveal"><img src="assets/craft.webp" alt="Барбер стрижёт волосы ножницами" data-i18n-alt="craftAlt" loading="lazy" width="1536" height="1024"></div>
+        <div class="craft-content">
+          <p class="eyebrow reveal" data-i18n="services">Услуги</p>
+          <h2 class="text-reveal" id="craft-title"><span data-i18n="craftTitle">Точность в каждом движении</span></h2>
+          <dl class="services">
+            <div class="reveal"><dt data-i18n="cutService">Мужская стрижка</dt><dd data-i18n="cutDescription">Подбор формы, стрижка и укладка.</dd></div>
+            <div class="reveal"><dt data-i18n="beardService">Оформление бороды</dt><dd data-i18n="beardDescription">Длина, форма и чистый контур.</dd></div>
+            <div class="reveal"><dt data-i18n="combinedService">Стрижка и борода</dt><dd data-i18n="combinedDescription">Всё за один визит.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit shell" aria-labelledby="visit-title">
+      <div>
+        <p class="eyebrow reveal" data-i18n="visitLabel">Перед визитом</p>
+        <h2 class="text-reveal" id="visit-title"><span data-i18n="visitTitle">О чём спросить барбера</span></h2>
+      </div>
+      <div class="questions">
+        <details class="reveal" open>
+          <summary data-i18n="shapeQuestion">Как понять, какая стрижка мне подойдёт?</summary>
+          <p data-i18n="shapeAnswer">Расскажи, что тебе нравится в нынешней стрижке и что мешает. Например, волосы торчат на висках или чёлка падает на глаза. Так барберу будет проще подобрать длину и форму.</p>
+        </details>
+        <details class="reveal">
+          <summary data-i18n="photoQuestion">Можно показать фото стрижки?</summary>
+          <p data-i18n="photoAnswer">Да. Если есть два ракурса, покажи оба. Скажи, что именно зацепило на фото — объём сверху, переход на висках или линия бороды.</p>
+        </details>
+        <details class="reveal">
+          <summary data-i18n="styleQuestion">А если я не хочу укладываться каждое утро?</summary>
+          <p data-i18n="styleAnswer">Скажи об этом до стрижки. Барбер посмотрит, как волосы ложатся сами, и предложит форму, которую легко поддерживать дома.</p>
+        </details>
+        <details class="reveal">
+          <summary data-i18n="growQuestion">Отращиваю бороду. Что попросить?</summary>
+          <p data-i18n="growAnswer">Покажи, какую длину хочешь получить. Можно убрать выбившиеся волоски и уточнить контур на щеках и шее, сохранив длину на подбородке.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="contact shell" id="contacts" aria-labelledby="contact-title">
+      <div>
+        <p class="eyebrow reveal" data-i18n="contactLabel">Запись</p>
+        <h2 class="text-reveal" id="contact-title"><span data-i18n="contactTitle">Увидимся<br>в кресле</span></h2>
+        <p class="lead reveal" data-i18n="contactLead">Напиши нам или позвони, чтобы выбрать услугу и удобное время.</p>
+      </div>
+      <div class="contact-links">
+        <a class="glass contact-link" href="#contacts" data-placeholder="WhatsApp"><svg class="icon" aria-hidden="true"><use href="#whatsapp"/></svg><span>WhatsApp</span><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+        <a class="glass contact-link" href="#contacts" data-placeholder="Telegram"><svg class="icon" aria-hidden="true"><use href="#telegram"/></svg><span>Telegram</span><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+        <a class="glass contact-link" href="#contacts" data-placeholder="phone"><svg class="icon" aria-hidden="true"><use href="#phone"/></svg><span>+7 XXX XXX XX XX</span><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer-inner">
+      <a class="brand" href="#top" aria-label="Hairchanges"><img src="assets/mark.png" width="35" height="35" alt=""><span>hairchanges</span></a>
+      <a class="back-top" href="#top"><span data-i18n="back">Наверх</span><svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></a>
+    </div>
+  </footer>
+
+</body>
+</html>

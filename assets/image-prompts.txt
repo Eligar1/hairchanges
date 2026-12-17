@@ -1,0 +1,13 @@
+ImageGen
+
+hero
+Wide 3:2 black-and-white photographic hero for a high-end urban barbershop website. Single real-looking 34-year-old man with clean slicked-back dark hair and refined full beard, in black high collar, dramatic near-profile facing LEFT with lowered gaze. Subject exclusively on RIGHT half (face center around x=70%, head and hair visible top to shoulder), left 45% entirely near black #0b0b0c for typography. Sculptural hard silver light grazing the hair, cheek and nose; mood restrained, sophisticated editorial portrait, textured skin, rich black shadows, black seamless backdrop blends into coat, very dark edges. Studio photography by a luxury men's grooming brand, crisp skin and hair. Absolutely no text, objects or graphics. All grayscale.
+
+styles
+Wide 3:2 editorial photo contact sheet for premium barbershop. Exactly THREE equal-width vertical portraits touching side by side, precisely separated at 1/3 and 2/3 width, no gutter no outside border, separate male models centered in each third against same soft charcoal seamless studio backgrounds, no crossover. Left panel: 25-year-old man textured short French crop with skin fade, clean shaven, facing slightly right. Center panel: 32-year-old man slick back with tapered sides and light stubble, facing left, higher contrast. Right panel: 39-year-old man with dark contoured full beard and short side-parted hair, facing slightly left. Tight top of hair to upper chest, complete haircut well within panel with headroom, dark neutral clothes. Photoreal monochrome silver-gelatin look, dramatic yet clear skin and haircut, distinct individuals and poses. No text, numbers or graphics.
+
+logo
+Minimalist standalone brand logomark, flat solid cool-white SILHOUETTE of a man's head in side profile facing left, slicked-back hair swept backwards and short sharp full beard, strong brow and jaw, visible nose and neck, two dark negative-space hair strokes max. Crisp elegant smooth filled geometry, mature premium barbershop icon, scalable and clear at 24px, no outlines, no texture, no circle, no lettering. Isolated centrally on genuine transparent alpha, no white background.
+
+craft
+Wide 3:2 quiet cinematic monochrome luxury barbershop detail photograph. A barber's hands at work, stainless steel shear and dark comb deliberately refining a man's short textured dark hair, close wet hair texture in clear focus; elegant side lighting on steel and individual hairs; face only partly visible lower right. Deep charcoal seamless background, sides and corners naturally fall to nearly black. Editorial photo, natural anatomy, five fingers per hand if visible, no text, no graphics, no sepia.
